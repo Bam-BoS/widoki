@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Przeglądaj nasze gumki recepturki – filtruj według koloru, rozmiaru i ceny.">
+  <title>Produkty – Gumki Recepturki</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <a href="index.html"><span>Gumki</span>Recepturki</a>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="search.html" class="active">Produkty</a></li>
+        <li><a href="cart.html">Koszyk</a></li>
+        <li><a href="order.html">Zamówienie</a></li>
+        <li><a href="admin-login.html">Admin</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Wyszukiwarka produktów</h1>
+    <div class="search-container">
+      <aside class="filters">
+        <h3>Filtry</h3>
+        <div class="filter-group">
+          <label for="color">Kolor</label>
+          <select id="color">
+            <option>Wszystkie</option>
+            <option>Czerwony</option>
+            <option>Zielony</option>
+            <option>Niebieski</option>
+            <option>Żółty</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="size">Rozmiar</label>
+          <select id="size">
+            <option>Wszystkie</option>
+            <option>Małe (3cm)</option>
+            <option>Średnie (5cm)</option>
+            <option>Duże (8cm)</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="price-min">Cena min (zł)</label>
+          <input type="number" id="price-min" min="0" step="0.01" value="0">
+        </div>
+        <div class="filter-group">
+          <label for="price-max">Cena max (zł)</label>
+          <input type="number" id="price-max" min="0" step="0.01" value="50">
+        </div>
+        <button class="btn btn-secondary">Filtruj</button>
+      </aside>
+
+      <section class="results">
+        <div class="results-header">
+          <p>Znaleziono 12 produktów</p>
+          <div class="sort">
+            <label for="sort">Sortuj:</label>
+            <select id="sort">
+              <option>Najpopularniejsze</option>
+              <option>Cena: rosnąco</option>
+              <option>Cena: malejąco</option>
+              <option>Nazwa A-Z</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="product-grid">
+            <!--Placeholdery w produktach (hardcoded)-->
+          <div class="product-card">
+            <div class="product-image"><img src="gumkiMix.webp" alt="Gumki mix"></div>
+            <div class="product-info">
+              <h3>Mix kolorów 100g</h3>
+              <p class="price">9,99 zł</p>
+              <a href="#" class="btn btn-small">Dodaj</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-image"><img src="gumkiZielone.webp" alt="Zielone"></div>
+            <div class="product-info">
+              <h3>Zielone gumki 50g</h3>
+              <p class="price">6,50 zł</p>
+              <a href="#" class="btn btn-small">Dodaj</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-image"><img src="gumkiNiebieskie.webp" alt="Niebieskie"></div>
+            <div class="product-info">
+              <h3>Niebieskie gumki 100g</h3>
+              <p class="price">11,20 zł</p>
+              <a href="#" class="btn btn-small">Dodaj</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-image"><img src="gumkiCzerwone.webp" alt="Czerwone"></div>
+            <div class="product-info">
+              <h3>Czerwone gumki 200g</h3>
+              <p class="price">19,90 zł</p>
+              <a href="#" class="btn btn-small">Dodaj</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Tobiasz Burzyński. Wszelkie prawa zastrzeżone.</p>
+  </footer>
+</body>
+</html>

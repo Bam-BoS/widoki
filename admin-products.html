@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Panel administracyjny – lista produktów w sklepie GumkiRecepturki.">
+  <title>Admin – produkty – Gumki Recepturki</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <a href="index.html"><span>Gumki</span>Recepturki</a>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="search.html">Produkty</a></li>
+        <li><a href="cart.html">Koszyk</a></li>
+        <li><a href="order.html">Zamówienie</a></li>
+        <li><a href="admin-login.html" class="active">Admin</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Zarządzanie towarami</h1>
+    <div class="add-button">
+      <a href="admin-product-add.html" class="btn">Dodaj nowy produkt</a>
+    </div>
+    <table class="admin-table">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Zdjęcie</th>
+          <th>Nazwa</th>
+          <th>Cena</th>
+          <th>Stan magazynowy</th>
+          <th>Akcje</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td><img src="gumkiMix.webp" alt="mix"></td>
+          <td>Mix kolorów 100g</td>
+          <td>9,99 zł</td>
+          <td>45</td>
+          <td class="actions">
+            <a href="admin-product-edit.html?id=1" class="btn-small">Edytuj</a>
+            <button class="btn-small btn-secondary">Usuń</button>
+          </td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td><img src="gumkiZielone.webp" alt="zielone"></td>
+          <td>Zielone gumki 50g</td>
+          <td>6,50 zł</td>
+          <td>32</td>
+          <td class="actions">
+            <a href="admin-product-edit.html?id=2" class="btn-small">Edytuj</a>
+            <button class="btn-small btn-secondary">Usuń</button>
+          </td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td><img src="gumkiNiebieskie.webp" alt="niebieskie"></td>
+          <td>Niebieskie gumki 100g</td>
+          <td>11,20 zł</td>
+          <td>28</td>
+          <td class="actions">
+            <a href="admin-product-edit.html?id=3" class="btn-small">Edytuj</a>
+            <button class="btn-small btn-secondary">Usuń</button>
+          </td>
+        </tr>
+        <tr>
+          <td>4</td>
+          <td><img src="gumkiCzerwone.webp" alt="czerwone"></td>
+          <td>Czerwone gumki 200g</td>
+          <td>19,90 zł</td>
+          <td>15</td>
+          <td class="actions">
+            <a href="admin-product-edit.html?id=4" class="btn-small">Edytuj</a>
+            <button class="btn-small btn-secondary">Usuń</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Tobiasz Burzyński. Wszelkie prawa zastrzeżone.</p>
+  </footer>
+</body>
+</html>

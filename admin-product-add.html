@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dodawanie nowego produktu do sklepu GumkiRecepturki.">
+  <title>Admin – dodaj produkt – Gumki Recepturki</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <a href="index.html"><span>Gumki</span>Recepturki</a>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="search.html">Produkty</a></li>
+        <li><a href="cart.html">Koszyk</a></li>
+        <li><a href="order.html">Zamówienie</a></li>
+        <li><a href="admin-login.html" class="active">Admin</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Dodaj nowy produkt</h1>
+    <form class="admin-form">
+      <div class="form-group">
+        <label for="name">Nazwa produktu</label>
+        <input type="text" id="name" required>
+      </div>
+      <div class="form-group">
+        <label for="description">Opis</label>
+        <textarea id="description" required></textarea>
+      </div>
+      <div class="form-group">
+        <label for="price">Cena (zł)</label>
+        <input type="number" id="price" step="0.01" min="0" required>
+      </div>
+      <div class="form-group">
+        <label for="stock">Stan magazynowy</label>
+        <input type="number" id="stock" min="0" required>
+      </div>
+      <div class="form-group">
+        <label for="image">Zdjęcie (placeholder)</label>
+        <input type="file" id="image" accept="image/*">
+        <small>Placeholder zostanie użyty automatycznie.</small>
+      </div>
+      <div class="form-group">
+        <button type="submit" class="btn">Zapisz produkt</button>
+        <a href="admin-products.html" class="btn btn-secondary">Anuluj</a>
+      </div>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Tobiasz Burzyński. Wszelkie prawa zastrzeżone.</p>
+  </footer>
+</body>
+</html>

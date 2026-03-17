@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Formularz zamówienia w sklepie GumkiRecepturki. Podaj dane dostawy i wybierz płatność.">
+  <title>Zamówienie – Gumki Recepturki</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <a href="index.html"><span>Gumki</span>Recepturki</a>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="search.html">Produkty</a></li>
+        <li><a href="cart.html">Koszyk</a></li>
+        <li><a href="order.html" class="active">Zamówienie</a></li>
+        <li><a href="admin-login.html">Admin</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Dane zamówienia</h1>
+    <div class="order-container">
+      <form class="order-form">
+        <h2>Dane osobowe i adres</h2>
+        <div class="form-group">
+          <label for="name">Imię i nazwisko</label>
+          <input type="text" id="name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Adres e-mail</label>
+          <input type="email" id="email" required>
+        </div>
+        <div class="form-group">
+          <label for="phone">Telefon</label>
+          <input type="tel" id="phone">
+        </div>
+        <div class="form-group">
+          <label for="address">Ulica i numer</label>
+          <input type="text" id="address" required>
+        </div>
+        <div class="form-group">
+          <label for="city">Miejscowość</label>
+          <input type="text" id="city" required>
+        </div>
+        <div class="form-group">
+          <label for="postal">Kod pocztowy</label>
+          <input type="text" id="postal" required>
+        </div>
+
+        <h2>Sposób płatności</h2>
+        <div class="form-group">
+          <select id="payment">
+            <option>Przelew tradycyjny</option>
+            <option>Karta kredytowa</option>
+            <option>Płatność przy odbiorze</option>
+          </select>
+        </div>
+
+        <h2>Uwagi do zamówienia</h2>
+        <div class="form-group">
+          <textarea id="notes" placeholder="np. dodatkowe instrukcje"></textarea>
+        </div>
+
+        <button type="submit" class="btn">Złóż zamówienie</button>
+      </form>
+
+      <aside class="order-summary">
+        <h3>Podsumowanie</h3>
+        <table>
+          <tr>
+            <td>Mix kolorów 100g (2 szt.)</td>
+            <td>19,98 zł</td>
+          </tr>
+          <tr>
+            <td>Zielone gumki 50g (1 szt.)</td>
+            <td>6,50 zł</td>
+          </tr>
+          <tr>
+            <td>Czerwone gumki 200g (1 szt.)</td>
+            <td>19,90 zł</td>
+          </tr>
+          <tr>
+            <td>Dostawa</td>
+            <td>9,99 zł</td>
+          </tr>
+          <tr class="total-row">
+            <td>Razem</td>
+            <td>56,37 zł</td>
+          </tr>
+        </table>
+      </aside>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Tobiasz Burzyński. Wszelkie prawa zastrzeżone.</p>
+  </footer>
+</body>
+</html>

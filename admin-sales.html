@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Panel zarządzania sprzedażą – lista zamówień w sklepie GumkiRecepturki.">
+  <title>Admin – sprzedaż – Gumki Recepturki</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <a href="index.html"><span>Gumki</span>Recepturki</a>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="search.html">Produkty</a></li>
+        <li><a href="cart.html">Koszyk</a></li>
+        <li><a href="order.html">Zamówienie</a></li>
+        <li><a href="admin-login.html" class="active">Admin</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Zarządzanie sprzedażą</h1>
+    <table class="admin-table">
+      <thead>
+        <tr>
+          <th>ID zamówienia</th>
+          <th>Data</th>
+          <th>Klient</th>
+          <th>Wartość</th>
+          <th>Status</th>
+          <th>Akcje</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>101</td>
+          <td>2026-03-15</td>
+          <td>Jarek</td>
+          <td>64,64 zł</td>
+          <td>Nowe</td>
+          <td class="actions">
+            <button class="btn-small">Zobacz</button>
+            <button class="btn-small btn-secondary">Zmień status</button>
+          </td>
+        </tr>
+        <tr>
+          <td>102</td>
+          <td>2026-03-14</td>
+          <td>Jerzy</td>
+          <td>32,96 zł</td>
+          <td>W realizacji</td>
+          <td class="actions">
+            <button class="btn-small">Zobacz</button>
+            <button class="btn-small btn-secondary">Zmień status</button>
+          </td>
+        </tr>
+        <tr>
+          <td>103</td>
+          <td>2026-03-13</td>
+          <td>Pawełek</td>
+          <td>112,48 zł</td>
+          <td>Wysłane</td>
+          <td class="actions">
+            <button class="btn-small">Zobacz</button>
+            <button class="btn-small btn-secondary">Zmień status</button>
+          </td>
+        </tr>
+        <tr>
+          <td>104</td>
+          <td>2026-03-12</td>
+          <td>Warłomir</td>
+          <td>4,20 zł</td>
+          <td>Zakończone</td>
+          <td class="actions">
+            <button class="btn-small">Zobacz</button>
+            <button class="btn-small btn-secondary">Zmień status</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="form-group">
+        <a href="admin-products.html" class="btn">Wróć na Panel Główny</a>
+      </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Tobiasz Burzyński. Wszelkie prawa zastrzeżone.</p>
+  </footer>
+</body>
+</html>

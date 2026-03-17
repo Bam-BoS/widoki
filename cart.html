@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Twój koszyk w sklepie GumkiRecepturki. Sprawdź zawartość i złóż zamówienie.">
+  <title>Koszyk – Gumki Recepturki</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <a href="index.html"><span>Gumki</span>Recepturki</a>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="search.html">Produkty</a></li>
+        <li><a href="cart.html" class="active">Koszyk</a></li>
+        <li><a href="order.html">Zamówienie</a></li>
+        <li><a href="admin-login.html">Admin</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Twój koszyk</h1>
+    <!--Placeholdery w koszyku (hardcoded)-->
+    <table class="cart-table">
+      <thead>
+        <tr>
+          <th>Produkt</th>
+          <th>Cena</th>
+          <th>Ilość</th>
+          <th>Razem</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td data-label="Produkt">Mix kolorów 100g</td>
+          <td data-label="Cena">9,99 zł</td>
+          <td data-label="Ilość"><input type="number" value="2" min="1" step="1"></td>
+          <td data-label="Razem">19,98 zł</td>
+          <td data-label=""><button class="btn-small btn-secondary">Usuń</button></td>
+        </tr>
+        <tr>
+          <td data-label="Produkt">Zielone gumki 50g</td>
+          <td data-label="Cena">6,50 zł</td>
+          <td data-label="Ilość"><input type="number" value="1" min="1" step="1"></td>
+          <td data-label="Razem">6,50 zł</td>
+          <td data-label=""><button class="btn-small btn-secondary">Usuń</button></td>
+        </tr>
+        <tr>
+          <td data-label="Produkt">Czerwone gumki 200g</td>
+          <td data-label="Cena">19,90 zł</td>
+          <td data-label="Ilość"><input type="number" value="1" min="1" step="1"></td>
+          <td data-label="Razem">19,90 zł</td>
+          <td data-label=""><button class="btn-small btn-secondary">Usuń</button></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="cart-summary">
+      <p>Suma produktów: <span>46,38 zł</span></p>
+      <p>Dostawa: <span>9,99 zł</span></p>
+      <p class="total">Razem: <span>56,37 zł</span></p>
+      <a href="order.html" class="btn">Przejdź do zamówienia</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Tobiasz Burzyński. Wszelkie prawa zastrzeżone.</p>
+  </footer>
+</body>
+</html>
